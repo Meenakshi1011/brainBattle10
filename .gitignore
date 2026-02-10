@@ -1,0 +1,16 @@
+# Ignore all application config files
+**/application.properties
+**/application.yml
+**/application.yaml
+
+# Build folders
+**/target/
+**/build/
+
+# IDEs
+**/.idea/
+**/*.iml
+**/.vscode/
+
+# OS
+.DS_Store
